@@ -1,0 +1,5 @@
+flowchart LR
+    C["DIM_CUSTOMER\nPK: customer_id\n8,554 Borrowers"] -->|1 : N| F["FACT_LOANS\nPK: loan_id\n12,000 Loans\nMetrics: Loan Amount, Default Flag,\nBalance, Risk Score, Eligibility"]
+    D["DIM_DATE\nPK: date_key\n1,096 Dates (2023-2025)"] -->|1 : N| F
+    P["DIM_LOAN_PURPOSE\nPK: purpose_id\n7 Purposes"] -->|1 : N| F
+    G["DIM_LOAN_GRADE\nPK: grade_code\n7 Grades (A-G)"] -->|1 : N| F

@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets & Credentials
+.env
+.env.*
+*.pem
+*.key
+*.secret
+secrets.toml
+
+# Temporary & Build Artifacts
+*.tmp
+*.bak
+*.log
+~$*.xlsx
+~$*.docx
+build/
+dist/

@@ -1,0 +1,29 @@
+<mxfile host="app.diagrams.net" modified="2026-12-05T18:00:00.000Z" agent="LoanIntelligence" version="24.7.17">
+  <diagram id="StarSchema" name="Loan Intelligence Star Schema">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="fact" value="FACT_LOANS&#xa;PK: loan_id&#xa;FK: customer_id, date_key, purpose_id, grade_code&#xa;loan_amount, loan_term_months, interest_rate&#xa;debt_to_income_ratio, loan_to_income_ratio&#xa;loan_status, is_eligible, default_flag&#xa;total_payment, outstanding_balance&#xa;risk_score, risk_category" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0F172A;fontColor=#FFFFFF;strokeColor=#2563EB;strokeWidth=2;fontStyle=1;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="390" y="210" width="340" height="200" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_cust" value="DIM_CUSTOMER&#xa;PK: customer_id&#xa;age, gender, employment_type&#xa;home_ownership, annual_income&#xa;income_band, credit_score&#xa;credit_score_range" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontColor=#0F172A;strokeColor=#0D9488;strokeWidth=2;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="240" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_date" value="DIM_DATE&#xa;PK: date_key&#xa;full_date, issue_year&#xa;issue_month_num, month_name&#xa;issue_year_month, issue_quarter" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontColor=#0F172A;strokeColor=#0D9488;strokeWidth=2;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="380" width="240" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_purpose" value="DIM_LOAN_PURPOSE&#xa;PK: purpose_id&#xa;loan_purpose&#xa;purpose_category" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontColor=#0F172A;strokeColor=#2563EB;strokeWidth=2;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="830" y="90" width="240" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_grade" value="DIM_LOAN_GRADE&#xa;PK: grade_code&#xa;grade_tier&#xa;grade_risk_weight" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontColor=#0F172A;strokeColor=#2563EB;strokeWidth=2;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="830" y="390" width="240" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#0D9488;strokeWidth=2;" edge="1" parent="1" source="dim_cust" target="fact"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#0D9488;strokeWidth=2;" edge="1" parent="1" source="dim_date" target="fact"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#2563EB;strokeWidth=2;" edge="1" parent="1" source="dim_purpose" target="fact"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#2563EB;strokeWidth=2;" edge="1" parent="1" source="dim_grade" target="fact"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

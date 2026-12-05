@@ -1,0 +1,5 @@
+risk_category,total_loans,portfolio_share_pct,eligible_loans,defaulted_loans,default_rate_pct,avg_risk_score,outstanding_balance
+Low Risk,753,6.28,594,9,1.52,20.48,2480220.99
+Moderate Risk,5289,44.08,4166,301,7.23,36.39,18498323.85
+High Risk,5251,43.76,4073,1229,30.17,53.39,25987053.08
+Critical Risk,707,5.89,581,383,65.92,69.71,5285969.2

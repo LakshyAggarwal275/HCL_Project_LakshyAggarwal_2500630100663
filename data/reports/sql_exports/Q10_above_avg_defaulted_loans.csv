@@ -1,0 +1,51 @@
+loan_id,customer_id,loan_grade,loan_purpose,income_band,loan_amount,outstanding_balance,credit_score,risk_category,loan_status
+LN-007355,CUST-02383,A,Auto,High Income ($100K+),45000.0,39082.24,795,Low Risk,Charged Off
+LN-004171,CUST-07054,C,Small Business,Upper-Middle ($60K-$100K),45000.0,38880.56,707,High Risk,Charged Off
+LN-011918,CUST-03223,E,Small Business,Upper-Middle ($60K-$100K),44800.0,38662.81,643,Critical Risk,Default
+LN-000310,CUST-00056,D,Small Business,High Income ($100K+),45000.0,37343.13,681,High Risk,Default
+LN-009800,CUST-04126,D,Debt Consolidation,High Income ($100K+),45000.0,37133.66,679,Moderate Risk,Charged Off
+LN-004652,CUST-02988,B,Debt Consolidation,Upper-Middle ($60K-$100K),42900.0,37058.09,745,Moderate Risk,Charged Off
+LN-000573,CUST-06190,B,Small Business,High Income ($100K+),45000.0,37031.28,772,Moderate Risk,Charged Off
+LN-005945,CUST-08170,C,Small Business,Upper-Middle ($60K-$100K),45000.0,36778.27,708,High Risk,Default
+LN-009474,CUST-08473,D,Debt Consolidation,High Income ($100K+),45000.0,36586.87,681,High Risk,Charged Off
+LN-008390,CUST-01317,C,Small Business,Upper-Middle ($60K-$100K),45000.0,36500.75,659,High Risk,Charged Off
+LN-004140,CUST-00093,D,Education,High Income ($100K+),44500.0,36396.97,688,Moderate Risk,Charged Off
+LN-007619,CUST-01966,C,Debt Consolidation,High Income ($100K+),45000.0,36332.55,712,Moderate Risk,Charged Off
+LN-003295,CUST-04279,F,Small Business,Upper-Middle ($60K-$100K),45000.0,35376.2,639,Critical Risk,Charged Off
+LN-002088,CUST-00931,B,Debt Consolidation,Upper-Middle ($60K-$100K),42000.0,35327.35,711,High Risk,Charged Off
+LN-006172,CUST-01089,A,Home Improvement,High Income ($100K+),40600.0,35285.58,808,Low Risk,Default
+LN-010388,CUST-05477,F,Debt Consolidation,Upper-Middle ($60K-$100K),40900.0,35174.56,585,Critical Risk,Charged Off
+LN-003153,CUST-07922,C,Small Business,High Income ($100K+),45000.0,35167.98,685,Moderate Risk,Default
+LN-001163,CUST-04668,E,Debt Consolidation,High Income ($100K+),45000.0,34990.2,641,High Risk,Charged Off
+LN-001522,CUST-01638,C,Debt Consolidation,Upper-Middle ($60K-$100K),42100.0,34568.73,672,High Risk,Charged Off
+LN-001460,CUST-01790,D,Small Business,High Income ($100K+),45000.0,34466.97,628,High Risk,Default
+LN-007143,CUST-08576,E,Debt Consolidation,High Income ($100K+),45000.0,34452.92,630,High Risk,Charged Off
+LN-011341,CUST-03172,C,Home Improvement,Upper-Middle ($60K-$100K),40300.0,33893.35,717,High Risk,Charged Off
+LN-001594,CUST-02808,E,Small Business,Upper-Middle ($60K-$100K),40600.0,33855.74,642,High Risk,Charged Off
+LN-005765,CUST-01748,D,Small Business,Upper-Middle ($60K-$100K),45000.0,33846.21,679,High Risk,Charged Off
+LN-008943,CUST-03686,B,Debt Consolidation,High Income ($100K+),45000.0,33740.95,730,Moderate Risk,Charged Off
+LN-007511,CUST-00190,D,Debt Consolidation,High Income ($100K+),45000.0,33122.85,673,High Risk,Default
+LN-008552,CUST-05044,C,Debt Consolidation,Upper-Middle ($60K-$100K),38300.0,33047.94,692,Moderate Risk,Charged Off
+LN-001723,CUST-02864,A,Personal,High Income ($100K+),45000.0,32981.44,830,Low Risk,Charged Off
+LN-001573,CUST-07196,B,Small Business,Upper-Middle ($60K-$100K),45000.0,32968.37,729,Moderate Risk,Charged Off
+LN-011440,CUST-07395,B,Debt Consolidation,Upper-Middle ($60K-$100K),39700.0,32899.24,712,Moderate Risk,Charged Off
+LN-000593,CUST-00672,D,Debt Consolidation,Upper-Middle ($60K-$100K),39100.0,32789.51,683,High Risk,Default
+LN-007255,CUST-04632,E,Home Improvement,High Income ($100K+),43200.0,32731.52,633,Critical Risk,Charged Off
+LN-004762,CUST-06230,C,Small Business,Upper-Middle ($60K-$100K),41600.0,32702.03,702,Moderate Risk,Default
+LN-000884,CUST-06842,C,Small Business,Upper-Middle ($60K-$100K),38100.0,32501.32,733,Moderate Risk,Default
+LN-012054,CUST-01570,G,Small Business,Upper-Middle ($60K-$100K),39500.0,32421.11,492,Critical Risk,Charged Off
+LN-010589,CUST-00909,D,Personal,High Income ($100K+),40600.0,32309.77,647,High Risk,Charged Off
+LN-010566,CUST-02632,B,Small Business,Upper-Middle ($60K-$100K),37100.0,32294.14,724,High Risk,Default
+LN-002948,CUST-03254,D,Small Business,Upper-Middle ($60K-$100K),41900.0,31959.58,648,Critical Risk,Default
+LN-004426,CUST-02937,F,Small Business,Upper-Middle ($60K-$100K),39300.0,31942.28,591,Critical Risk,Default
+LN-008060,CUST-06466,E,Debt Consolidation,High Income ($100K+),36300.0,31763.65,615,High Risk,Charged Off
+LN-001900,CUST-08352,C,Debt Consolidation,High Income ($100K+),45000.0,31724.25,677,High Risk,Charged Off
+LN-011750,CUST-06395,B,Home Improvement,Upper-Middle ($60K-$100K),38700.0,31248.14,761,Moderate Risk,Default
+LN-009575,CUST-01473,C,Small Business,Lower-Middle ($35K-$60K),37000.0,31231.73,696,High Risk,Charged Off
+LN-009691,CUST-02557,D,Debt Consolidation,High Income ($100K+),45000.0,30957.67,662,High Risk,Charged Off
+LN-004118,CUST-08583,C,Education,High Income ($100K+),35800.0,30918.55,694,High Risk,Charged Off
+LN-012001,CUST-04549,C,Debt Consolidation,High Income ($100K+),42300.0,30768.69,750,Moderate Risk,Charged Off
+LN-007270,CUST-05824,E,Debt Consolidation,Upper-Middle ($60K-$100K),38100.0,30701.7,616,High Risk,Charged Off
+LN-002880,CUST-05712,A,Small Business,Upper-Middle ($60K-$100K),45000.0,30551.87,788,Moderate Risk,Charged Off
+LN-001775,CUST-08573,E,Debt Consolidation,Upper-Middle ($60K-$100K),41300.0,30545.3,598,Critical Risk,Default
+LN-001143,CUST-08097,C,Small Business,High Income ($100K+),45000.0,30495.85,697,High Risk,Default

@@ -1,0 +1,2 @@
+total_loans,eligible_loans,total_borrowers,total_loan_amount,defaulted_loans,default_rate_pct,avg_loan_amount,avg_credit_score,outstanding_balance,high_risk_loans
+12000,9414,8554,224052100.0,1922,20.42,18671.01,691.7,52251567.12,5958

@@ -1,0 +1,8 @@
+loan_purpose,purpose_category,total_loans,eligible_loans,defaulted_loans,default_rate_pct,total_loan_amount,outstanding_balance
+Small Business,Commercial,1413,1108,311,28.07,33066300.0,9182863.82
+Debt Consolidation,Debt Restructuring,3825,3001,670,22.33,78898200.0,18818359.45
+Personal,Personal Consumption,1438,1132,226,19.96,20684200.0,4733264.48
+Education,Human Capital,1169,925,169,18.27,19059300.0,4019801.52
+Home Improvement,Property & Asset,1808,1400,253,18.07,36494700.0,8326616.53
+Medical,Personal Welfare,1224,961,163,16.96,16215100.0,3339243.21
+Auto,Vehicle & Mobility,1123,887,130,14.66,19634300.0,3831418.11

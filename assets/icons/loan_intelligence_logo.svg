@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Loan Intelligence Logo">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#1E293B" stroke="#0D9488" stroke-width="2.5"/>
+  <path d="M18 42V28" stroke="#60A5FA" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M29 42V22" stroke="#2563EB" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M40 42V16" stroke="#0D9488" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M16 25L29 18L44 13" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="44" cy="13" r="3" fill="#0D9488"/>
+  <path d="M16 47H48" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+</svg>

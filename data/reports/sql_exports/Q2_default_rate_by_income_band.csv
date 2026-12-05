@@ -1,0 +1,5 @@
+income_band,total_loans,eligible_loans,defaulted_loans,default_rate_pct,avg_loan_amount,avg_credit_score
+Low Income (<$35K),1822,1443,507,35.14,8315.48,641.4
+Lower-Middle ($35K-$60K),4609,3609,846,23.44,14120.18,678.0
+Upper-Middle ($60K-$100K),4055,3176,476,14.99,22753.27,710.0
+High Income ($100K+),1514,1186,93,7.84,34053.43,745.2

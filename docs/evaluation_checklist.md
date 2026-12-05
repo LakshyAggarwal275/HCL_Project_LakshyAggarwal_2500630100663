@@ -1,0 +1,28 @@
+# Strict Final Evaluation Checklist (Phase P20)
+**Project No. 6 — Loan Default Analysis and Risk Dashboard (`LOAN INTELLIGENCE`)**  
+**Submitted by Lakshy Aggarwal** | Roll No: `2500320100663` | Class: `CSE-22`
+
+> **Audit Policy:** Every P1–P20 deliverable is graded strictly against verified artifacts in the workspace. Incomplete or externally disconnected environments are marked `PARTIAL` with transparent rationale—never overstated as full external tool execution.
+
+| Phase / Requirement | Expected Deliverable | Actual Deliverable | Status | Missing Work / Note | Recommended Correction |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **P1 — Choose & Define** | 3-sentence problem statement, 4 objectives, 5 business questions, scope, KPIs | `docs/problem_statement.md` | **PASS** | None | None |
+| **P2 — Project Synopsis** | One-page academic synopsis with 6-week plan | `docs/synopsis.md` | **PASS** | None | None |
+| **P3 — SRS** | FR/NFR IDs, measurable NFR checks, data & acceptance criteria | `docs/srs.md` | **PASS** | None | None |
+| **P4 — Dataset Generation** | Review 3 public datasets + 10,000+ seeded synthetic loans with 8 defect classes | `docs/public_datasets_review.md`, `src/data_generator.py`, `data/raw/` (12,250 raw + UCI ref separate) | **PASS** | None | None |
+| **P5 — Data Dictionary** | Auto-inspected column metadata in MD & Excel without nonexistent fields | `src/generate_data_dictionary.py`, `docs/data_dictionary.md`, `docs/data_dictionary.xlsx` (96 entries) | **PASS** | None | None |
+| **P6 — Data Cleaning** | Reproducible cleaning script, audit CSV, DQ report, preserved rejected records | `src/data_cleaning.py`, `data/clean/loans_clean.csv` (12,000), `data/rejected/rejected_loans.csv` (250), `docs/data_quality_report.md` | **PASS** | None | None |
+| **P7 — Data Model** | 5-table Star Schema, constraints, SQLite & Oracle DDL, ER & Star diagrams + Draw.io guide | `sql/schema.sql`, `sql/oracle/01_oracle_ddl.sql`, `assets/diagrams/` (`.mmd`, `.drawio`, `.png`), `docs/data_model_and_diagrams.md` | **PASS** | None | None |
+| **P8 — SQL Analytics** | SQLite warehouse, >=7 analytical queries (`JOIN`, `CASE`, `LAG`, subquery), CSV exports, Oracle 19c scripts | `src/database.py`, `database/loan_analytics.db`, `sql/queries.sql` (10 queries), `sql/oracle/` | **PARTIAL** | Oracle 19c SQL scripts verified syntactically but not executed against a live Oracle server (unavailable locally) | Run `sql/oracle/*.sql` in Oracle SQL*Plus / SQL Developer when connected to an Oracle instance |
+| **P9 — Python Analysis & Charts** | Real KPI JSON + >=4 high-DPI PNG charts + insights summary | `reports/kpis.json`, `assets/charts/` (6 PNGs), `docs/insights_summary.md` | **PASS** | None | None |
+| **P10 — Jupyter Notebook** | End-to-end executable notebook with Markdown explanations & Colab support | `notebooks/loan_default_analysis.ipynb` (executed top-to-bottom via `nbconvert`) | **PASS** | None | None |
+| **P11 — Streamlit Dashboard** | 12-page fintech dashboard, persistent global filters, 3 interactive drill-downs, simulator, SQL workbench, downloads | `app/streamlit_app.py`, `app/pages/` (12 pages), live at `http://localhost:8501` | **PASS** | None | None |
+| **P12 — Power BI Data Model** | Star-schema CSVs, click-by-click guide, 12+ DAX measures | `powerbi/datasets/`, `powerbi/dax_measures.dax` (14 measures), `powerbi/data_model.md` | **PASS** | None | None |
+| **P13 — Power BI Report** | 4-page blueprint, slicers, drill-through, matching JSON theme (PBIX only if PBI Desktop installed) | `powerbi/theme.json`, `powerbi/setup_guide.md` | **PARTIAL** | Power BI Desktop absent on host so `.pbix` binary was not generated (not fabricated) | Open Power BI Desktop on Windows 11 and follow `powerbi/setup_guide.md` to save `.pbix` |
+| **P14 — Excel Analytics** | 6-sheet workbook with live formulas, charts, conditional formatting, Pivot/Slicer guide | `excel/loan_analysis_dashboard.xlsx`, `src/create_excel_dashboard.py` | **PARTIAL** | Native PivotTables/slicers documented; Excel COM formula recalculation blocked in sandbox (`Access is denied`) | Open workbook in Microsoft Excel desktop (`Ctrl+Alt+F9`) and save to populate formula cache & optionally insert PivotTables |
+| **P15 — Testing** | Automated pytest suite covering keys, nulls, ranges, Python=SQL, 3 defect cases, empty/zero-denom, UI startup | `tests/test_pipeline.py`, `tests/conftest.py`, `reports/test_results.csv` (16/16 PASSED) | **PASS** | None | None |
+| **P16 — README** | Professional GitHub README with verified stats, screenshots, 5-step guide, limitations & AI disclosure | `README.md` | **PASS** | Demo video link holds clearly labeled placeholder pending user screen recording | Record 4-minute demo using `docs/viva_questions.md` script and insert URL |
+| **P17 — Final Project Report** | 18-section A4 PDF + Dataset Details PDF with charts, screenshots, tables & visual QA | `reports/Loan_Default_Analysis_Report.pdf`, `reports/Dataset_Details_Report.pdf`, `docs/final_report.md` | **PASS** | None | None |
+| **P18 — Explanation & Viva** | Beginner explanations, >=50 viva Q&A, mock viva & demo script | `docs/viva_questions.md` (55 Q&A + explanations + script) | **PASS** | None | None |
+| **P19 — Debugging** | Root-cause fixes without breaking working modules | Resolved `Q8` column alias (`c.credit_score`), `AppTest` path resolution, `nbconvert` module invocation, KPI card alignment CSS | **PASS** | None | None |
+| **P20 — Final Review & Packaging** | Strict audit checklist, Git config, Windows `.bat` launchers, submission `.zip` | `docs/evaluation_checklist.md`, `.gitignore`, `setup_project.bat`, `run_project.bat`, `Lakshy_Aggarwal_2500320100663_CSE22_HCL_Project06.zip` | **PASS** | None | None |

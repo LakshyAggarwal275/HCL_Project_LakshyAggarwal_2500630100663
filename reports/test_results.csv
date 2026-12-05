@@ -1,0 +1,19 @@
+test_id,outcome,duration_sec,executed_at_utc,details
+tests/test_pipeline.py::test_unique_primary_keys_and_row_accounting,PASSED,0.0232,2026-12-05 18:58:41,OK
+tests/test_pipeline.py::test_required_fields_complete,PASSED,0.0058,2026-12-05 18:58:41,OK
+tests/test_pipeline.py::test_valid_value_ranges,PASSED,0.0052,2026-12-05 18:58:41,OK
+tests/test_pipeline.py::test_python_and_sql_totals_reconcile,PASSED,0.0772,2026-12-05 18:58:42,OK
+tests/test_pipeline.py::test_star_schema_referential_integrity,PASSED,0.0375,2026-12-05 18:58:42,OK
+tests/test_pipeline.py::test_default_rate_calculation_exact_formula,PASSED,0.0046,2026-12-05 18:58:42,OK
+tests/test_pipeline.py::test_risk_classification_and_zero_leakage,PASSED,0.0185,2026-12-05 18:58:42,OK
+tests/test_pipeline.py::test_missing_annual_income_handled,PASSED,0.0627,2026-12-05 18:58:42,OK
+tests/test_pipeline.py::test_extreme_loan_amounts_detected,PASSED,0.0301,2026-12-05 18:58:42,OK
+tests/test_pipeline.py::test_inconsistent_loan_status_codes_detected,PASSED,0.0357,2026-12-05 18:58:42,OK
+tests/test_pipeline.py::test_empty_dataset_graceful,PASSED,0.0092,2026-12-05 18:58:42,OK
+tests/test_pipeline.py::test_filter_combinations_and_zero_denominator,PASSED,0.0110,2026-12-05 18:58:42,OK
+tests/test_pipeline.py::test_required_deliverable_files_exist,PASSED,0.0113,2026-12-05 18:58:42,OK
+tests/test_pipeline.py::test_student_configuration,PASSED,0.0001,2026-12-05 18:58:42,OK
+tests/test_pipeline.py::test_database_connectivity_and_readonly_sql_guard,PASSED,0.0152,2026-12-05 18:58:42,OK
+tests/test_pipeline.py::test_streamlit_application_startup,PASSED,10.2786,2026-12-05 18:58:52,OK
+tests/test_pipeline.py::test_filters_and_three_drilldowns_interactive,PASSED,8.1136,2026-12-05 18:59:00,OK
+tests/test_pipeline.py::test_pdf_reports_contain_clickable_github_annotations,PASSED,0.0030,2026-12-05 18:59:00,OK

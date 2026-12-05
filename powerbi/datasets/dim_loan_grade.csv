@@ -1,0 +1,8 @@
+grade_code,grade_tier,grade_risk_weight
+A,Prime,1.0
+B,Near-Prime,2.8
+C,Standard,5.0
+D,Sub-Standard,7.5
+E,Elevated Risk,9.5
+F,High Risk,11.0
+G,Speculative,12.0

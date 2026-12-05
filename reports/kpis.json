@@ -1,0 +1,727 @@
+{
+  "portfolio_kpis": {
+    "total_loans": 12000,
+    "eligible_loans": 9414,
+    "total_borrowers": 8554,
+    "total_loan_amount": 224052100.0,
+    "defaulted_loans": 1922,
+    "default_rate": 20.42,
+    "avg_loan_amount": 18671.01,
+    "avg_credit_score": 691.7,
+    "outstanding_balance": 52251567.12,
+    "high_risk_loans": 5958,
+    "total_payment": 206520900.42,
+    "avg_interest_rate": 14.82,
+    "avg_dti": 22.19,
+    "currency_code": "USD",
+    "currency_symbol": "$"
+  },
+  "by_loan_grade": [
+    {
+      "loan_grade": "A",
+      "total_loans": 1807,
+      "eligible_loans": 1410,
+      "defaulted_loans": 25,
+      "default_rate": 1.77,
+      "total_loan_amount": 44203800.0,
+      "avg_loan_amount": 24462.53,
+      "outstanding_balance": 6991023.47,
+      "avg_credit_score": 791.6,
+      "avg_interest_rate": 7.23
+    },
+    {
+      "loan_grade": "B",
+      "total_loans": 1994,
+      "eligible_loans": 1581,
+      "defaulted_loans": 83,
+      "default_rate": 5.25,
+      "total_loan_amount": 42877000.0,
+      "avg_loan_amount": 21503.01,
+      "outstanding_balance": 6967850.95,
+      "avg_credit_score": 739.5,
+      "avg_interest_rate": 10.04
+    },
+    {
+      "loan_grade": "C",
+      "total_loans": 2630,
+      "eligible_loans": 2053,
+      "defaulted_loans": 255,
+      "default_rate": 12.42,
+      "total_loan_amount": 50957100.0,
+      "avg_loan_amount": 19375.32,
+      "outstanding_balance": 10831986.32,
+      "avg_credit_score": 704.4,
+      "avg_interest_rate": 13.44
+    },
+    {
+      "loan_grade": "D",
+      "total_loans": 2553,
+      "eligible_loans": 1968,
+      "defaulted_loans": 473,
+      "default_rate": 24.03,
+      "total_loan_amount": 43212100.0,
+      "avg_loan_amount": 16926.01,
+      "outstanding_balance": 11717084.52,
+      "avg_credit_score": 667.4,
+      "avg_interest_rate": 16.89
+    },
+    {
+      "loan_grade": "E",
+      "total_loans": 1886,
+      "eligible_loans": 1475,
+      "defaulted_loans": 545,
+      "default_rate": 36.95,
+      "total_loan_amount": 28362100.0,
+      "avg_loan_amount": 15038.23,
+      "outstanding_balance": 9478447.06,
+      "avg_credit_score": 630.1,
+      "avg_interest_rate": 20.47
+    },
+    {
+      "loan_grade": "F",
+      "total_loans": 837,
+      "eligible_loans": 681,
+      "defaulted_loans": 370,
+      "default_rate": 54.33,
+      "total_loan_amount": 11292500.0,
+      "avg_loan_amount": 13491.64,
+      "outstanding_balance": 4664090.65,
+      "avg_credit_score": 588.8,
+      "avg_interest_rate": 23.68
+    },
+    {
+      "loan_grade": "G",
+      "total_loans": 293,
+      "eligible_loans": 246,
+      "defaulted_loans": 171,
+      "default_rate": 69.51,
+      "total_loan_amount": 3147500.0,
+      "avg_loan_amount": 10742.32,
+      "outstanding_balance": 1601084.15,
+      "avg_credit_score": 540.1,
+      "avg_interest_rate": 26.71
+    }
+  ],
+  "by_income_band": [
+    {
+      "income_band": "Low Income (<$35K)",
+      "total_loans": 1822,
+      "eligible_loans": 1443,
+      "defaulted_loans": 507,
+      "default_rate": 35.14,
+      "total_loan_amount": 15150800.0,
+      "avg_loan_amount": 8315.48,
+      "outstanding_balance": 4810546.03,
+      "avg_credit_score": 641.4,
+      "avg_interest_rate": 18.57
+    },
+    {
+      "income_band": "Lower-Middle ($35K-$60K)",
+      "total_loans": 4609,
+      "eligible_loans": 3609,
+      "defaulted_loans": 846,
+      "default_rate": 23.44,
+      "total_loan_amount": 65079900.0,
+      "avg_loan_amount": 14120.18,
+      "outstanding_balance": 17506639.56,
+      "avg_credit_score": 678.0,
+      "avg_interest_rate": 15.77
+    },
+    {
+      "income_band": "Upper-Middle ($60K-$100K)",
+      "total_loans": 4055,
+      "eligible_loans": 3176,
+      "defaulted_loans": 476,
+      "default_rate": 14.99,
+      "total_loan_amount": 92264500.0,
+      "avg_loan_amount": 22753.27,
+      "outstanding_balance": 20501488.3,
+      "avg_credit_score": 710.0,
+      "avg_interest_rate": 13.48
+    },
+    {
+      "income_band": "High Income ($100K+)",
+      "total_loans": 1514,
+      "eligible_loans": 1186,
+      "defaulted_loans": 93,
+      "default_rate": 7.84,
+      "total_loan_amount": 51556900.0,
+      "avg_loan_amount": 34053.43,
+      "outstanding_balance": 9432893.23,
+      "avg_credit_score": 745.2,
+      "avg_interest_rate": 10.98
+    }
+  ],
+  "by_loan_purpose": [
+    {
+      "loan_purpose": "Small Business",
+      "total_loans": 1413,
+      "eligible_loans": 1108,
+      "defaulted_loans": 311,
+      "default_rate": 28.07,
+      "total_loan_amount": 33066300.0,
+      "avg_loan_amount": 23401.49,
+      "outstanding_balance": 9182863.82,
+      "avg_credit_score": 689.4,
+      "avg_interest_rate": 15.08
+    },
+    {
+      "loan_purpose": "Debt Consolidation",
+      "total_loans": 3825,
+      "eligible_loans": 3001,
+      "defaulted_loans": 670,
+      "default_rate": 22.33,
+      "total_loan_amount": 78898200.0,
+      "avg_loan_amount": 20626.98,
+      "outstanding_balance": 18818359.45,
+      "avg_credit_score": 690.8,
+      "avg_interest_rate": 14.91
+    },
+    {
+      "loan_purpose": "Personal",
+      "total_loans": 1438,
+      "eligible_loans": 1132,
+      "defaulted_loans": 226,
+      "default_rate": 19.96,
+      "total_loan_amount": 20684200.0,
+      "avg_loan_amount": 14384.01,
+      "outstanding_balance": 4733264.48,
+      "avg_credit_score": 693.0,
+      "avg_interest_rate": 14.71
+    },
+    {
+      "loan_purpose": "Education",
+      "total_loans": 1169,
+      "eligible_loans": 925,
+      "defaulted_loans": 169,
+      "default_rate": 18.27,
+      "total_loan_amount": 19059300.0,
+      "avg_loan_amount": 16303.93,
+      "outstanding_balance": 4019801.52,
+      "avg_credit_score": 692.1,
+      "avg_interest_rate": 14.78
+    },
+    {
+      "loan_purpose": "Home Improvement",
+      "total_loans": 1808,
+      "eligible_loans": 1400,
+      "defaulted_loans": 253,
+      "default_rate": 18.07,
+      "total_loan_amount": 36494700.0,
+      "avg_loan_amount": 20185.12,
+      "outstanding_balance": 8326616.53,
+      "avg_credit_score": 693.2,
+      "avg_interest_rate": 14.69
+    },
+    {
+      "loan_purpose": "Medical",
+      "total_loans": 1224,
+      "eligible_loans": 961,
+      "defaulted_loans": 163,
+      "default_rate": 16.96,
+      "total_loan_amount": 16215100.0,
+      "avg_loan_amount": 13247.63,
+      "outstanding_balance": 3339243.21,
+      "avg_credit_score": 693.0,
+      "avg_interest_rate": 14.62
+    },
+    {
+      "loan_purpose": "Auto",
+      "total_loans": 1123,
+      "eligible_loans": 887,
+      "defaulted_loans": 130,
+      "default_rate": 14.66,
+      "total_loan_amount": 19634300.0,
+      "avg_loan_amount": 17483.79,
+      "outstanding_balance": 3831418.11,
+      "avg_credit_score": 692.4,
+      "avg_interest_rate": 14.76
+    }
+  ],
+  "by_risk_category": [
+    {
+      "risk_category": "Low Risk",
+      "total_loans": 753,
+      "eligible_loans": 594,
+      "defaulted_loans": 9,
+      "default_rate": 1.52,
+      "total_loan_amount": 17640200.0,
+      "avg_loan_amount": 23426.56,
+      "outstanding_balance": 2480220.99,
+      "avg_credit_score": 804.8,
+      "avg_interest_rate": 7.55
+    },
+    {
+      "risk_category": "Moderate Risk",
+      "total_loans": 5289,
+      "eligible_loans": 4166,
+      "defaulted_loans": 301,
+      "default_rate": 7.23,
+      "total_loan_amount": 105851800.0,
+      "avg_loan_amount": 20013.58,
+      "outstanding_balance": 18498323.85,
+      "avg_credit_score": 730.3,
+      "avg_interest_rate": 11.47
+    },
+    {
+      "risk_category": "High Risk",
+      "total_loans": 5251,
+      "eligible_loans": 4073,
+      "defaulted_loans": 1229,
+      "default_rate": 30.17,
+      "total_loan_amount": 89523100.0,
+      "avg_loan_amount": 17048.77,
+      "outstanding_balance": 25987053.08,
+      "avg_credit_score": 652.2,
+      "avg_interest_rate": 18.04
+    },
+    {
+      "risk_category": "Critical Risk",
+      "total_loans": 707,
+      "eligible_loans": 581,
+      "defaulted_loans": 383,
+      "default_rate": 65.92,
+      "total_loan_amount": 11037000.0,
+      "avg_loan_amount": 15611.03,
+      "outstanding_balance": 5285969.2,
+      "avg_credit_score": 576.6,
+      "avg_interest_rate": 23.68
+    }
+  ],
+  "by_loan_status": [
+    {
+      "loan_status": "Charged Off",
+      "total_loans": 1339,
+      "eligible_loans": 1339,
+      "defaulted_loans": 1339,
+      "default_rate": 100.0,
+      "total_loan_amount": 21776200.0,
+      "avg_loan_amount": 16263.03,
+      "outstanding_balance": 14196074.03,
+      "avg_credit_score": 639.2,
+      "avg_interest_rate": 19.07
+    },
+    {
+      "loan_status": "Default",
+      "total_loans": 583,
+      "eligible_loans": 583,
+      "defaulted_loans": 583,
+      "default_rate": 100.0,
+      "total_loan_amount": 9573300.0,
+      "avg_loan_amount": 16420.75,
+      "outstanding_balance": 6308261.69,
+      "avg_credit_score": 633.8,
+      "avg_interest_rate": 19.57
+    },
+    {
+      "loan_status": "Current",
+      "total_loans": 1846,
+      "eligible_loans": 0,
+      "defaulted_loans": 0,
+      "default_rate": 0.0,
+      "total_loan_amount": 34693900.0,
+      "avg_loan_amount": 18794.1,
+      "outstanding_balance": 22717351.84,
+      "avg_credit_score": 692.5,
+      "avg_interest_rate": 14.75
+    },
+    {
+      "loan_status": "Fully Paid",
+      "total_loans": 7492,
+      "eligible_loans": 7492,
+      "defaulted_loans": 0,
+      "default_rate": 0.0,
+      "total_loan_amount": 144398100.0,
+      "avg_loan_amount": 19273.64,
+      "outstanding_balance": 0.0,
+      "avg_credit_score": 705.2,
+      "avg_interest_rate": 13.72
+    },
+    {
+      "loan_status": "In Grace Period",
+      "total_loans": 358,
+      "eligible_loans": 0,
+      "defaulted_loans": 0,
+      "default_rate": 0.0,
+      "total_loan_amount": 6457900.0,
+      "avg_loan_amount": 18038.83,
+      "outstanding_balance": 4231098.52,
+      "avg_credit_score": 692.6,
+      "avg_interest_rate": 14.75
+    },
+    {
+      "loan_status": "Late (31-120 days)",
+      "total_loans": 382,
+      "eligible_loans": 0,
+      "defaulted_loans": 0,
+      "default_rate": 0.0,
+      "total_loan_amount": 7152700.0,
+      "avg_loan_amount": 18724.35,
+      "outstanding_balance": 4798781.04,
+      "avg_credit_score": 696.3,
+      "avg_interest_rate": 14.52
+    }
+  ],
+  "monthly_trends": [
+    {
+      "issue_year_month": "2023-01",
+      "total_loans": 366,
+      "eligible_loans": 340,
+      "defaulted_loans": 67,
+      "default_rate": 19.71,
+      "prev_month_default_rate": NaN,
+      "mom_change_pct_pts": NaN,
+      "total_loan_amount": 6775700.0
+    },
+    {
+      "issue_year_month": "2023-02",
+      "total_loans": 304,
+      "eligible_loans": 288,
+      "defaulted_loans": 58,
+      "default_rate": 20.14,
+      "prev_month_default_rate": 19.71,
+      "mom_change_pct_pts": 0.43,
+      "total_loan_amount": 5872400.0
+    },
+    {
+      "issue_year_month": "2023-03",
+      "total_loans": 333,
+      "eligible_loans": 310,
+      "defaulted_loans": 58,
+      "default_rate": 18.71,
+      "prev_month_default_rate": 20.14,
+      "mom_change_pct_pts": -1.43,
+      "total_loan_amount": 5748100.0
+    },
+    {
+      "issue_year_month": "2023-04",
+      "total_loans": 348,
+      "eligible_loans": 330,
+      "defaulted_loans": 63,
+      "default_rate": 19.09,
+      "prev_month_default_rate": 18.71,
+      "mom_change_pct_pts": 0.38,
+      "total_loan_amount": 6708500.0
+    },
+    {
+      "issue_year_month": "2023-05",
+      "total_loans": 369,
+      "eligible_loans": 339,
+      "defaulted_loans": 74,
+      "default_rate": 21.83,
+      "prev_month_default_rate": 19.09,
+      "mom_change_pct_pts": 2.74,
+      "total_loan_amount": 6739400.0
+    },
+    {
+      "issue_year_month": "2023-06",
+      "total_loans": 314,
+      "eligible_loans": 287,
+      "defaulted_loans": 55,
+      "default_rate": 19.16,
+      "prev_month_default_rate": 21.83,
+      "mom_change_pct_pts": -2.67,
+      "total_loan_amount": 6012600.0
+    },
+    {
+      "issue_year_month": "2023-07",
+      "total_loans": 344,
+      "eligible_loans": 324,
+      "defaulted_loans": 70,
+      "default_rate": 21.6,
+      "prev_month_default_rate": 19.16,
+      "mom_change_pct_pts": 2.44,
+      "total_loan_amount": 6554900.0
+    },
+    {
+      "issue_year_month": "2023-08",
+      "total_loans": 320,
+      "eligible_loans": 290,
+      "defaulted_loans": 58,
+      "default_rate": 20.0,
+      "prev_month_default_rate": 21.6,
+      "mom_change_pct_pts": -1.6,
+      "total_loan_amount": 6305200.0
+    },
+    {
+      "issue_year_month": "2023-09",
+      "total_loans": 362,
+      "eligible_loans": 331,
+      "defaulted_loans": 62,
+      "default_rate": 18.73,
+      "prev_month_default_rate": 20.0,
+      "mom_change_pct_pts": -1.27,
+      "total_loan_amount": 6711500.0
+    },
+    {
+      "issue_year_month": "2023-10",
+      "total_loans": 333,
+      "eligible_loans": 304,
+      "defaulted_loans": 62,
+      "default_rate": 20.39,
+      "prev_month_default_rate": 18.73,
+      "mom_change_pct_pts": 1.66,
+      "total_loan_amount": 6367300.0
+    },
+    {
+      "issue_year_month": "2023-11",
+      "total_loans": 339,
+      "eligible_loans": 307,
+      "defaulted_loans": 80,
+      "default_rate": 26.06,
+      "prev_month_default_rate": 20.39,
+      "mom_change_pct_pts": 5.67,
+      "total_loan_amount": 6340100.0
+    },
+    {
+      "issue_year_month": "2023-12",
+      "total_loans": 315,
+      "eligible_loans": 292,
+      "defaulted_loans": 53,
+      "default_rate": 18.15,
+      "prev_month_default_rate": 26.06,
+      "mom_change_pct_pts": -7.91,
+      "total_loan_amount": 6040700.0
+    },
+    {
+      "issue_year_month": "2024-01",
+      "total_loans": 315,
+      "eligible_loans": 259,
+      "defaulted_loans": 66,
+      "default_rate": 25.48,
+      "prev_month_default_rate": 18.15,
+      "mom_change_pct_pts": 7.33,
+      "total_loan_amount": 5766600.0
+    },
+    {
+      "issue_year_month": "2024-02",
+      "total_loans": 312,
+      "eligible_loans": 272,
+      "defaulted_loans": 57,
+      "default_rate": 20.96,
+      "prev_month_default_rate": 25.48,
+      "mom_change_pct_pts": -4.52,
+      "total_loan_amount": 5988000.0
+    },
+    {
+      "issue_year_month": "2024-03",
+      "total_loans": 311,
+      "eligible_loans": 262,
+      "defaulted_loans": 56,
+      "default_rate": 21.37,
+      "prev_month_default_rate": 20.96,
+      "mom_change_pct_pts": 0.41,
+      "total_loan_amount": 5737600.0
+    },
+    {
+      "issue_year_month": "2024-04",
+      "total_loans": 343,
+      "eligible_loans": 282,
+      "defaulted_loans": 68,
+      "default_rate": 24.11,
+      "prev_month_default_rate": 21.37,
+      "mom_change_pct_pts": 2.74,
+      "total_loan_amount": 6593100.0
+    },
+    {
+      "issue_year_month": "2024-05",
+      "total_loans": 337,
+      "eligible_loans": 275,
+      "defaulted_loans": 57,
+      "default_rate": 20.73,
+      "prev_month_default_rate": 24.11,
+      "mom_change_pct_pts": -3.38,
+      "total_loan_amount": 6113600.0
+    },
+    {
+      "issue_year_month": "2024-06",
+      "total_loans": 318,
+      "eligible_loans": 258,
+      "defaulted_loans": 56,
+      "default_rate": 21.71,
+      "prev_month_default_rate": 20.73,
+      "mom_change_pct_pts": 0.98,
+      "total_loan_amount": 6277900.0
+    },
+    {
+      "issue_year_month": "2024-07",
+      "total_loans": 309,
+      "eligible_loans": 238,
+      "defaulted_loans": 53,
+      "default_rate": 22.27,
+      "prev_month_default_rate": 21.71,
+      "mom_change_pct_pts": 0.56,
+      "total_loan_amount": 5924600.0
+    },
+    {
+      "issue_year_month": "2024-08",
+      "total_loans": 319,
+      "eligible_loans": 253,
+      "defaulted_loans": 54,
+      "default_rate": 21.34,
+      "prev_month_default_rate": 22.27,
+      "mom_change_pct_pts": -0.93,
+      "total_loan_amount": 5786400.0
+    },
+    {
+      "issue_year_month": "2024-09",
+      "total_loans": 316,
+      "eligible_loans": 237,
+      "defaulted_loans": 55,
+      "default_rate": 23.21,
+      "prev_month_default_rate": 21.34,
+      "mom_change_pct_pts": 1.87,
+      "total_loan_amount": 5729900.0
+    },
+    {
+      "issue_year_month": "2024-10",
+      "total_loans": 381,
+      "eligible_loans": 290,
+      "defaulted_loans": 56,
+      "default_rate": 19.31,
+      "prev_month_default_rate": 23.21,
+      "mom_change_pct_pts": -3.9,
+      "total_loan_amount": 6938700.0
+    },
+    {
+      "issue_year_month": "2024-11",
+      "total_loans": 317,
+      "eligible_loans": 240,
+      "defaulted_loans": 60,
+      "default_rate": 25.0,
+      "prev_month_default_rate": 19.31,
+      "mom_change_pct_pts": 5.69,
+      "total_loan_amount": 5896100.0
+    },
+    {
+      "issue_year_month": "2024-12",
+      "total_loans": 330,
+      "eligible_loans": 237,
+      "defaulted_loans": 54,
+      "default_rate": 22.78,
+      "prev_month_default_rate": 25.0,
+      "mom_change_pct_pts": -2.22,
+      "total_loan_amount": 6322500.0
+    },
+    {
+      "issue_year_month": "2025-01",
+      "total_loans": 346,
+      "eligible_loans": 228,
+      "defaulted_loans": 49,
+      "default_rate": 21.49,
+      "prev_month_default_rate": 22.78,
+      "mom_change_pct_pts": -1.29,
+      "total_loan_amount": 6603400.0
+    },
+    {
+      "issue_year_month": "2025-02",
+      "total_loans": 328,
+      "eligible_loans": 238,
+      "defaulted_loans": 50,
+      "default_rate": 21.01,
+      "prev_month_default_rate": 21.49,
+      "mom_change_pct_pts": -0.48,
+      "total_loan_amount": 5990300.0
+    },
+    {
+      "issue_year_month": "2025-03",
+      "total_loans": 350,
+      "eligible_loans": 244,
+      "defaulted_loans": 44,
+      "default_rate": 18.03,
+      "prev_month_default_rate": 21.01,
+      "mom_change_pct_pts": -2.98,
+      "total_loan_amount": 6411500.0
+    },
+    {
+      "issue_year_month": "2025-04",
+      "total_loans": 351,
+      "eligible_loans": 243,
+      "defaulted_loans": 28,
+      "default_rate": 11.52,
+      "prev_month_default_rate": 18.03,
+      "mom_change_pct_pts": -6.51,
+      "total_loan_amount": 6557800.0
+    },
+    {
+      "issue_year_month": "2025-05",
+      "total_loans": 356,
+      "eligible_loans": 233,
+      "defaulted_loans": 43,
+      "default_rate": 18.45,
+      "prev_month_default_rate": 11.52,
+      "mom_change_pct_pts": 6.93,
+      "total_loan_amount": 6315300.0
+    },
+    {
+      "issue_year_month": "2025-06",
+      "total_loans": 345,
+      "eligible_loans": 230,
+      "defaulted_loans": 47,
+      "default_rate": 20.43,
+      "prev_month_default_rate": 18.45,
+      "mom_change_pct_pts": 1.98,
+      "total_loan_amount": 6092800.0
+    },
+    {
+      "issue_year_month": "2025-07",
+      "total_loans": 307,
+      "eligible_loans": 190,
+      "defaulted_loans": 34,
+      "default_rate": 17.89,
+      "prev_month_default_rate": 20.43,
+      "mom_change_pct_pts": -2.54,
+      "total_loan_amount": 5719300.0
+    },
+    {
+      "issue_year_month": "2025-08",
+      "total_loans": 327,
+      "eligible_loans": 209,
+      "defaulted_loans": 41,
+      "default_rate": 19.62,
+      "prev_month_default_rate": 17.89,
+      "mom_change_pct_pts": 1.73,
+      "total_loan_amount": 6025800.0
+    },
+    {
+      "issue_year_month": "2025-09",
+      "total_loans": 312,
+      "eligible_loans": 174,
+      "defaulted_loans": 30,
+      "default_rate": 17.24,
+      "prev_month_default_rate": 19.62,
+      "mom_change_pct_pts": -2.38,
+      "total_loan_amount": 5510100.0
+    },
+    {
+      "issue_year_month": "2025-10",
+      "total_loans": 340,
+      "eligible_loans": 203,
+      "defaulted_loans": 38,
+      "default_rate": 18.72,
+      "prev_month_default_rate": 17.24,
+      "mom_change_pct_pts": 1.48,
+      "total_loan_amount": 6441400.0
+    },
+    {
+      "issue_year_month": "2025-11",
+      "total_loans": 329,
+      "eligible_loans": 184,
+      "defaulted_loans": 31,
+      "default_rate": 16.85,
+      "prev_month_default_rate": 18.72,
+      "mom_change_pct_pts": -1.87,
+      "total_loan_amount": 6213500.0
+    },
+    {
+      "issue_year_month": "2025-12",
+      "total_loans": 354,
+      "eligible_loans": 193,
+      "defaulted_loans": 35,
+      "default_rate": 18.13,
+      "prev_month_default_rate": 16.85,
+      "mom_change_pct_pts": 1.28,
+      "total_loan_amount": 6919500.0
+    }
+  ]
+}

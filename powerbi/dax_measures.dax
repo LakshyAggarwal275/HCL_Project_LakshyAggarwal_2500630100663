@@ -1,0 +1,81 @@
+-- ============================================================================
+-- LOAN INTELLIGENCE — POWER BI DAX MEASURES
+-- Project No. 6: Loan Default Analysis and Risk Dashboard
+-- Submitted by Lakshy Aggarwal | Roll No: 2500320100663 | CSE-22
+-- ============================================================================
+
+-- 1. Total Loans
+Total Loans = COUNT(fact_loans[loan_id])
+
+-- 2. Total Loan Amount
+Total Loan Amount = SUM(fact_loans[loan_amount])
+
+-- 3. Total Borrowers
+Total Borrowers = DISTINCTCOUNT(fact_loans[customer_id])
+
+-- 4. Eligible Loans (Matured / Resolved Cohort Only)
+Eligible Loans =
+CALCULATE(
+    COUNT(fact_loans[loan_id]),
+    fact_loans[is_eligible] = 1
+)
+
+-- 5. Defaulted Loans (Within Eligible Cohort)
+Defaulted Loans =
+CALCULATE(
+    COUNT(fact_loans[loan_id]),
+    fact_loans[is_eligible] = 1,
+    fact_loans[default_flag] = 1
+)
+
+-- 6. Default Rate (%) — Cross-tool Reconciled Formula
+Default Rate (%) =
+VAR EligCount = [Eligible Loans]
+VAR DefCount = [Defaulted Loans]
+RETURN
+IF(
+    EligCount > 0,
+    DIVIDE(DefCount, EligCount, 0) * 100,
+    0
+)
+
+-- 7. Average Loan Amount
+Average Loan Amount = AVERAGE(fact_loans[loan_amount])
+
+-- 8. Average Credit Score
+Average Credit Score = AVERAGE(dim_customer[credit_score])
+
+-- 9. Outstanding Balance
+Outstanding Balance = SUM(fact_loans[outstanding_balance])
+
+-- 10. Default Rate by Grade (Explicit Grade Evaluation Context)
+Default Rate by Grade =
+CALCULATE(
+    [Default Rate (%)],
+    ALLEXCEPT(dim_loan_grade, dim_loan_grade[grade_code])
+)
+
+-- 11. Default Rate by Income Band (Explicit Income Band Context)
+Default Rate by Income Band =
+CALCULATE(
+    [Default Rate (%)],
+    ALLEXCEPT(dim_customer, dim_customer[income_band])
+)
+
+-- 12. Default Rate by Purpose (Explicit Purpose Context)
+Default Rate by Purpose =
+CALCULATE(
+    [Default Rate (%)],
+    ALLEXCEPT(dim_loan_purpose, dim_loan_purpose[loan_purpose])
+)
+
+-- 13. Supplementary: High-Risk Loans (High + Critical Risk)
+High-Risk Loans =
+CALCULATE(
+    COUNT(fact_loans[loan_id]),
+    fact_loans[risk_category] IN {"High Risk", "Critical Risk"}
+)
+
+-- 14. Supplementary: High-Risk Portfolio Share (%)
+High-Risk Share (%) =
+DIVIDE([High-Risk Loans], [Total Loans], 0) * 100

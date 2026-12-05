@@ -1,0 +1,8 @@
+loan_grade,grade_tier,total_loans,eligible_loans,defaulted_loans,default_rate_pct,total_loan_amount,avg_interest_rate
+A,Prime,1807,1410,25,1.77,44203800.0,7.23
+B,Near-Prime,1994,1581,83,5.25,42877000.0,10.04
+C,Standard,2630,2053,255,12.42,50957100.0,13.44
+D,Sub-Standard,2553,1968,473,24.03,43212100.0,16.89
+E,Elevated Risk,1886,1475,545,36.95,28362100.0,20.47
+F,High Risk,837,681,370,54.33,11292500.0,23.68
+G,Speculative,293,246,171,69.51,3147500.0,26.71

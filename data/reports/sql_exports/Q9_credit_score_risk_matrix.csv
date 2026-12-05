@@ -1,0 +1,15 @@
+credit_score_range,risk_category,total_loans,eligible_loans,defaulted_loans,default_rate_pct
+Excellent (800-850),Low Risk,425,339,5,1.47
+Excellent (800-850),Moderate Risk,229,174,3,1.72
+Fair (580-669),Critical Risk,340,271,163,60.15
+Fair (580-669),High Risk,3270,2579,876,33.97
+Fair (580-669),Moderate Risk,296,221,39,17.65
+Good (670-739),Critical Risk,1,0,0,0.0
+Good (670-739),High Risk,1739,1307,277,21.19
+Good (670-739),Low Risk,16,11,0,0.0
+Good (670-739),Moderate Risk,2905,2306,209,9.06
+Poor (300-579),Critical Risk,366,310,220,70.97
+Poor (300-579),High Risk,192,145,71,48.97
+Very Good (740-799),High Risk,50,42,5,11.9
+Very Good (740-799),Low Risk,312,244,4,1.64
+Very Good (740-799),Moderate Risk,1859,1465,50,3.41

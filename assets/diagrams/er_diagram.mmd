@@ -1,0 +1,60 @@
+erDiagram
+    DIM_CUSTOMER ||--o{ FACT_LOANS : "borrows (1:N)"
+    DIM_DATE ||--o{ FACT_LOANS : "originated_on (1:N)"
+    DIM_LOAN_PURPOSE ||--o{ FACT_LOANS : "classifies (1:N)"
+    DIM_LOAN_GRADE ||--o{ FACT_LOANS : "grades (1:N)"
+
+    DIM_CUSTOMER {
+        TEXT customer_id PK
+        INTEGER age
+        TEXT gender
+        TEXT employment_type
+        TEXT home_ownership
+        REAL annual_income
+        TEXT income_band
+        INTEGER credit_score
+        TEXT credit_score_range
+    }
+
+    DIM_DATE {
+        INTEGER date_key PK
+        TEXT full_date
+        INTEGER issue_year
+        INTEGER issue_month_num
+        TEXT month_name
+        TEXT issue_year_month
+        TEXT issue_quarter
+    }
+
+    DIM_LOAN_PURPOSE {
+        INTEGER purpose_id PK
+        TEXT loan_purpose
+        TEXT purpose_category
+    }
+
+    DIM_LOAN_GRADE {
+        TEXT grade_code PK
+        TEXT grade_tier
+        REAL grade_risk_weight
+    }
+
+    FACT_LOANS {
+        TEXT loan_id PK
+        TEXT customer_id FK
+        INTEGER date_key FK
+        INTEGER purpose_id FK
+        TEXT grade_code FK
+        REAL loan_amount
+        INTEGER loan_term_months
+        REAL interest_rate
+        REAL debt_to_income_ratio
+        REAL loan_to_income_ratio
+        INTEGER existing_loans
+        TEXT loan_status
+        INTEGER is_eligible
+        INTEGER default_flag
+        REAL total_payment
+        REAL outstanding_balance
+        REAL risk_score
+        TEXT risk_category
+    }
