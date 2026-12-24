@@ -1,6 +1,6 @@
 # LOAN INTELLIGENCE — Credit Risk & Portfolio Analytics
 **Project No. 6 — Loan Default Analysis and Risk Dashboard**  
-**Domain:** Banking  | **Evaluation Institution:** HCLTech Career Shaper
+**Domain:** Banking and Finance  | **Evaluation Institution:** HCLTech Career Shaper
 
 > **Submitted by:** **Lakshy Aggarwal** | **Roll Number:** `2500320100663` | **Class / Section:** `CSE-22` (`B.Tech 2nd Year CSE`)  
 > **GitHub Username:** `LakshyAggarwal275`  
