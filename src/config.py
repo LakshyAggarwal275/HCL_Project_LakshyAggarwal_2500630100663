@@ -1,4 +1,4 @@
-"""Centralized configuration, student metadata, analytical rules, and palette definitions."""
+"""Centralized configuration, student metadata, analytical rules, and palette definitions"""
 
 from __future__ import annotations
 
