@@ -9,7 +9,7 @@
 ---
 
 ## 1. Problem Statement
-Retail ending institutions process thousands of loan applications across diverse borrower income tiers, credit grades, and loan purposes, yet fragmented spreadsheets and inconsistent status codes obscure true portfolio default exposure. Without an automated data-cleaning pipeline, standardized risk-band definitions, and reconciled analytical metrics across Python, SQL, Excel, and Business Intelligence dashboards, credit risk teams cannot accurately isolate high-risk borrower segments or track monthly delinquency trends. This project builds an end-to-end **Loan Intelligence** analytics platform that ingests raw loan records, resolves data-quality anomalies transparently, computes prospective risk bands without outcome leakage, and delivers interactive, cross-tool verified credit risk insights.
+Retail lending institutions process thousands of loan applications across diverse borrower income tiers, credit grades, and loan purposes, yet fragmented spreadsheets and inconsistent status codes obscure true portfolio default exposure. Without an automated data-cleaning pipeline, standardized risk-band definitions, and reconciled analytical metrics across Python, SQL, Excel, and Business Intelligence dashboards, credit risk teams cannot accurately isolate high-risk borrower segments or track monthly delinquency trends. This project builds an end-to-end **Loan Intelligence** analytics platform that ingests raw loan records, resolves data-quality anomalies transparently, computes prospective risk bands without outcome leakage, and delivers interactive, cross-tool verified credit risk insights.
 
 ---
 
