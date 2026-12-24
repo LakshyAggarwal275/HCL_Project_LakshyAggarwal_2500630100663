@@ -1,4 +1,4 @@
-"""Reproducible data cleaning pipeline with full audit trail and quarantine preservation"""
+"""Reproducible data cleaning pipeline with full audit trail and quarantine preservation."""
 
 from __future__ import annotations
 
